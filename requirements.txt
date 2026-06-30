@@ -1,0 +1,7 @@
+pandas
+numpy
+
+# Optional serving / dashboard dependencies
+fastapi
+uvicorn
+streamlit

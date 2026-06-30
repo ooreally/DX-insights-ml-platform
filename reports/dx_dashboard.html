@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DX Insights ML Dashboard</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 32px; color: #1f2937; }
+    h1, h2 { margin-bottom: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(160px, 1fr)); gap: 12px; margin: 20px 0; }
+    .metric { border: 1px solid #d1d5db; border-radius: 6px; padding: 14px; background: #f9fafb; }
+    .label { font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: .04em; }
+    .value { font-size: 24px; font-weight: 700; margin-top: 6px; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 28px; font-size: 13px; }
+    th, td { border: 1px solid #d1d5db; padding: 8px; text-align: left; }
+    th { background: #eef2ff; }
+    code { background: #f3f4f6; padding: 2px 4px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>DX Insights ML Dashboard</h1>
+  <p>Generated from scored synthetic engineering telemetry. The dashboard summarizes developer-experience risk signals and model outputs for interview/demo use.</p>
+  <div class="grid">
+    <div class="metric"><div class="label">Events</div><div class="value">2,500</div></div>
+    <div class="metric"><div class="label">PR Delay Rate</div><div class="value">69.6%</div></div>
+    <div class="metric"><div class="label">CI Failure Rate</div><div class="value">61.7%</div></div>
+    <div class="metric"><div class="label">AI Assisted</div><div class="value">34.1%</div></div>
+  </div>
+  <h2>Model Metrics</h2>
+  <table><thead><tr><th>model</th><th>accuracy</th><th>precision</th><th>recall</th><th>f1</th><th>roc_auc</th></tr></thead><tbody><tr><td>PR delay risk</td><td>0.804</td><td>0.8451</td><td>0.8835</td><td>0.8639</td><td>0.8782</td></tr><tr><td>CI failure risk</td><td>0.638</td><td>0.6447</td><td>0.861</td><td>0.7373</td><td>0.6832</td></tr></tbody></table>
+  <h2>Team Summary</h2>
+  <table><thead><tr><th>team</th><th>events</th><th>pr_delay_rate</th><th>ci_failure_rate</th><th>avg_pr_delay_score</th><th>avg_ci_failure_score</th><th>ai_assisted_rate</th></tr></thead><tbody><tr><td>core-platform</td><td>465</td><td>68.0%</td><td>62.8%</td><td>68.1%</td><td>64.8%</td><td>32.3%</td></tr><tr><td>data-eng</td><td>534</td><td>69.7%</td><td>59.0%</td><td>68.7%</td><td>58.2%</td><td>36.1%</td></tr><tr><td>growth</td><td>256</td><td>68.4%</td><td>65.2%</td><td>67.9%</td><td>67.3%</td><td>35.9%</td></tr><tr><td>mobile</td><td>367</td><td>67.6%</td><td>61.6%</td><td>67.8%</td><td>62.7%</td><td>33.0%</td></tr><tr><td>payments</td><td>459</td><td>73.2%</td><td>63.2%</td><td>73.3%</td><td>64.6%</td><td>33.1%</td></tr><tr><td>risk</td><td>419</td><td>69.7%</td><td>60.1%</td><td>68.8%</td><td>59.8%</td><td>34.4%</td></tr></tbody></table>
+  <h2>Highest Risk Events</h2>
+  <table><thead><tr><th>event_id</th><th>team</th><th>repo</th><th>change_type</th><th>pr_delay_risk_score</th><th>ci_failure_risk_score</th><th>ai_assisted</th></tr></thead><tbody><tr><td>evt_01127</td><td>mobile</td><td>analytics-ui</td><td>refactor</td><td>1.0</td><td>0.9597</td><td>0</td></tr><tr><td>evt_00214</td><td>mobile</td><td>analytics-ui</td><td>feature</td><td>0.9999</td><td>0.9879</td><td>0</td></tr><tr><td>evt_00992</td><td>risk</td><td>analytics-ui</td><td>refactor</td><td>0.9999</td><td>0.9303</td><td>0</td></tr><tr><td>evt_01956</td><td>payments</td><td>api-gateway</td><td>config</td><td>0.9998</td><td>0.9326</td><td>0</td></tr><tr><td>evt_00542</td><td>risk</td><td>etl-orchestrator</td><td>feature</td><td>0.9998</td><td>0.9284</td><td>0</td></tr><tr><td>evt_00916</td><td>core-platform</td><td>etl-orchestrator</td><td>refactor</td><td>0.9997</td><td>0.9362</td><td>1</td></tr><tr><td>evt_01077</td><td>payments</td><td>api-gateway</td><td>bugfix</td><td>0.9996</td><td>0.8778</td><td>0</td></tr><tr><td>evt_00110</td><td>payments</td><td>risk-engine</td><td>bugfix</td><td>0.9996</td><td>0.8758</td><td>1</td></tr><tr><td>evt_01410</td><td>risk</td><td>analytics-ui</td><td>hotfix</td><td>0.9996</td><td>0.8612</td><td>0</td></tr><tr><td>evt_00222</td><td>mobile</td><td>analytics-ui</td><td>bugfix</td><td>0.9996</td><td>0.8389</td><td>0</td></tr><tr><td>evt_01888</td><td>risk</td><td>api-gateway</td><td>feature</td><td>0.9995</td><td>0.9512</td><td>1</td></tr><tr><td>evt_02197</td><td>payments</td><td>analytics-ui</td><td>refactor</td><td>0.9995</td><td>0.8423</td><td>1</td></tr></tbody></table>
+</body>
+</html>

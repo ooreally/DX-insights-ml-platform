@@ -1,0 +1,362 @@
+{
+  "target": "ci_failed",
+  "model_type": "standardized_logistic_regression_numpy",
+  "threshold": 0.5,
+  "features": [
+    "files_changed",
+    "lines_added",
+    "lines_deleted",
+    "author_tenure_months",
+    "review_comments",
+    "reviewers_requested",
+    "prior_failed_builds_30d",
+    "open_bugs_linked",
+    "dependency_touched",
+    "test_files_changed",
+    "ai_assisted",
+    "complexity_score",
+    "total_lines_changed",
+    "review_load",
+    "test_coverage_proxy",
+    "is_weekend",
+    "team_core-platform",
+    "team_data-eng",
+    "team_growth",
+    "team_mobile",
+    "team_payments",
+    "team_risk",
+    "repo_analytics-ui",
+    "repo_api-gateway",
+    "repo_etl-orchestrator",
+    "repo_mobile-app",
+    "repo_risk-engine",
+    "change_bugfix",
+    "change_config",
+    "change_feature",
+    "change_hotfix",
+    "change_refactor"
+  ],
+  "standardization": {
+    "mean": {
+      "files_changed": 8.0155,
+      "lines_added": 152.6815,
+      "lines_deleted": 67.34,
+      "author_tenure_months": 35.5225,
+      "review_comments": 3.995,
+      "reviewers_requested": 2.5045,
+      "prior_failed_builds_30d": 1.066,
+      "open_bugs_linked": 0.8,
+      "dependency_touched": 0.238,
+      "test_files_changed": 1.965,
+      "ai_assisted": 0.343,
+      "complexity_score": 0.581095,
+      "total_lines_changed": 220.0215,
+      "review_load": 9.906,
+      "test_coverage_proxy": 0.280299,
+      "is_weekend": 0.2795,
+      "team_core-platform": 0.183,
+      "team_data-eng": 0.211,
+      "team_growth": 0.1005,
+      "team_mobile": 0.1545,
+      "team_payments": 0.1835,
+      "team_risk": 0.1675,
+      "repo_analytics-ui": 0.1885,
+      "repo_api-gateway": 0.201,
+      "repo_etl-orchestrator": 0.204,
+      "repo_mobile-app": 0.1985,
+      "repo_risk-engine": 0.208,
+      "change_bugfix": 0.2845,
+      "change_config": 0.1115,
+      "change_feature": 0.4055,
+      "change_hotfix": 0.048,
+      "change_refactor": 0.1505
+    },
+    "std": {
+      "files_changed": 2.642018,
+      "lines_added": 76.464338,
+      "lines_deleted": 45.380419,
+      "author_tenure_months": 20.512667,
+      "review_comments": 2.013697,
+      "reviewers_requested": 1.110846,
+      "prior_failed_builds_30d": 1.013728,
+      "open_bugs_linked": 0.896103,
+      "dependency_touched": 0.425859,
+      "test_files_changed": 1.454914,
+      "ai_assisted": 0.474711,
+      "complexity_score": 0.303171,
+      "total_lines_changed": 88.699718,
+      "review_load": 6.987286,
+      "test_coverage_proxy": 0.25677,
+      "is_weekend": 0.448754,
+      "team_core-platform": 0.386667,
+      "team_data-eng": 0.408018,
+      "team_growth": 0.300666,
+      "team_mobile": 0.361427,
+      "team_payments": 0.387076,
+      "team_risk": 0.373422,
+      "repo_analytics-ui": 0.391111,
+      "repo_api-gateway": 0.400748,
+      "repo_etl-orchestrator": 0.402969,
+      "repo_mobile-app": 0.398871,
+      "repo_risk-engine": 0.405877,
+      "change_bugfix": 0.451176,
+      "change_config": 0.31475,
+      "change_feature": 0.490989,
+      "change_hotfix": 0.213766,
+      "change_refactor": 0.357561
+    }
+  },
+  "coefficients": {
+    "intercept": 0.570763,
+    "files_changed": 0.486774,
+    "lines_added": 0.089441,
+    "lines_deleted": -0.074223,
+    "author_tenure_months": 0.086633,
+    "review_comments": 0.039756,
+    "reviewers_requested": 0.049238,
+    "prior_failed_builds_30d": 0.26606,
+    "open_bugs_linked": 0.119212,
+    "dependency_touched": 0.026294,
+    "test_files_changed": -0.093201,
+    "ai_assisted": -0.056108,
+    "complexity_score": 0.190578,
+    "total_lines_changed": 0.039129,
+    "review_load": -0.065702,
+    "test_coverage_proxy": -0.056745,
+    "is_weekend": -0.033254,
+    "team_core-platform": 0.040597,
+    "team_data-eng": -0.083751,
+    "team_growth": 0.092913,
+    "team_mobile": -0.006145,
+    "team_payments": 0.034082,
+    "team_risk": -0.054718,
+    "repo_analytics-ui": 0.003474,
+    "repo_api-gateway": -0.020076,
+    "repo_etl-orchestrator": -0.001926,
+    "repo_mobile-app": 0.03821,
+    "repo_risk-engine": -0.019163,
+    "change_bugfix": -0.027094,
+    "change_config": 0.006089,
+    "change_feature": -0.014738,
+    "change_hotfix": -0.014267,
+    "change_refactor": 0.057595
+  },
+  "top_features": [
+    {
+      "feature": "files_changed",
+      "coefficient": 0.486774
+    },
+    {
+      "feature": "prior_failed_builds_30d",
+      "coefficient": 0.26606
+    },
+    {
+      "feature": "complexity_score",
+      "coefficient": 0.190578
+    },
+    {
+      "feature": "open_bugs_linked",
+      "coefficient": 0.119212
+    },
+    {
+      "feature": "test_files_changed",
+      "coefficient": -0.093201
+    },
+    {
+      "feature": "team_growth",
+      "coefficient": 0.092913
+    },
+    {
+      "feature": "lines_added",
+      "coefficient": 0.089441
+    },
+    {
+      "feature": "author_tenure_months",
+      "coefficient": 0.086633
+    },
+    {
+      "feature": "team_data-eng",
+      "coefficient": -0.083751
+    },
+    {
+      "feature": "lines_deleted",
+      "coefficient": -0.074223
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "files_changed",
+      "baseline_f1": 0.7373,
+      "shuffled_f1": 0.7098,
+      "f1_drop": 0.0275
+    },
+    {
+      "feature": "complexity_score",
+      "baseline_f1": 0.7373,
+      "shuffled_f1": 0.7265,
+      "f1_drop": 0.0108
+    },
+    {
+      "feature": "author_tenure_months",
+      "baseline_f1": 0.7373,
+      "shuffled_f1": 0.7273,
+      "f1_drop": 0.01
+    },
+    {
+      "feature": "repo_mobile-app",
+      "baseline_f1": 0.7373,
+      "shuffled_f1": 0.7286,
+      "f1_drop": 0.0087
+    },
+    {
+      "feature": "test_files_changed",
+      "baseline_f1": 0.7373,
+      "shuffled_f1": 0.7289,
+      "f1_drop": 0.0084
+    },
+    {
+      "feature": "review_comments",
+      "baseline_f1": 0.7373,
+      "shuffled_f1": 0.7299,
+      "f1_drop": 0.0074
+    },
+    {
+      "feature": "test_coverage_proxy",
+      "baseline_f1": 0.7373,
+      "shuffled_f1": 0.7312,
+      "f1_drop": 0.0061
+    },
+    {
+      "feature": "total_lines_changed",
+      "baseline_f1": 0.7373,
+      "shuffled_f1": 0.7315,
+      "f1_drop": 0.0058
+    },
+    {
+      "feature": "review_load",
+      "baseline_f1": 0.7373,
+      "shuffled_f1": 0.7318,
+      "f1_drop": 0.0055
+    },
+    {
+      "feature": "lines_added",
+      "baseline_f1": 0.7373,
+      "shuffled_f1": 0.7323,
+      "f1_drop": 0.005
+    }
+  ],
+  "threshold_sweep": [
+    {
+      "accuracy": 0.6,
+      "precision": 0.5975,
+      "recall": 0.9864,
+      "f1": 0.7442,
+      "tp": 291,
+      "tn": 9,
+      "fp": 196,
+      "fn": 4,
+      "threshold": 0.3
+    },
+    {
+      "accuracy": 0.61,
+      "precision": 0.605,
+      "recall": 0.9763,
+      "f1": 0.7471,
+      "tp": 288,
+      "tn": 17,
+      "fp": 188,
+      "fn": 7,
+      "threshold": 0.35
+    },
+    {
+      "accuracy": 0.626,
+      "precision": 0.6174,
+      "recall": 0.9627,
+      "f1": 0.7523,
+      "tp": 284,
+      "tn": 29,
+      "fp": 176,
+      "fn": 11,
+      "threshold": 0.4
+    },
+    {
+      "accuracy": 0.638,
+      "precision": 0.6313,
+      "recall": 0.9288,
+      "f1": 0.7517,
+      "tp": 274,
+      "tn": 45,
+      "fp": 160,
+      "fn": 21,
+      "threshold": 0.45
+    },
+    {
+      "accuracy": 0.638,
+      "precision": 0.6447,
+      "recall": 0.861,
+      "f1": 0.7373,
+      "tp": 254,
+      "tn": 65,
+      "fp": 140,
+      "fn": 41,
+      "threshold": 0.5
+    },
+    {
+      "accuracy": 0.642,
+      "precision": 0.6657,
+      "recall": 0.7898,
+      "f1": 0.7225,
+      "tp": 233,
+      "tn": 88,
+      "fp": 117,
+      "fn": 62,
+      "threshold": 0.55
+    },
+    {
+      "accuracy": 0.642,
+      "precision": 0.6921,
+      "recall": 0.7085,
+      "f1": 0.7002,
+      "tp": 209,
+      "tn": 112,
+      "fp": 93,
+      "fn": 86,
+      "threshold": 0.6
+    },
+    {
+      "accuracy": 0.624,
+      "precision": 0.7296,
+      "recall": 0.5763,
+      "f1": 0.6439,
+      "tp": 170,
+      "tn": 142,
+      "fp": 63,
+      "fn": 125,
+      "threshold": 0.65
+    },
+    {
+      "accuracy": 0.592,
+      "precision": 0.7459,
+      "recall": 0.4678,
+      "f1": 0.575,
+      "tp": 138,
+      "tn": 158,
+      "fp": 47,
+      "fn": 157,
+      "threshold": 0.7
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.638,
+    "precision": 0.6447,
+    "recall": 0.861,
+    "f1": 0.7373,
+    "tp": 254,
+    "tn": 65,
+    "fp": 140,
+    "fn": 41,
+    "roc_auc": 0.6832
+  },
+  "train_rows": 2000,
+  "test_rows": 500
+}
